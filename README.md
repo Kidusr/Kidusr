@@ -29,11 +29,11 @@ Computer vision engineer · M.Sc. Computer Science and Technology, Central China
 Proctoring for remote interviews from an ordinary webcam. It spots phones, notes and second people, notices when someone else takes the seat or the video is a replayed loop, and learns where the candidate's screen is, so the camera can sit anywhere.\
 Python · PyTorch · YOLO11 · MediaPipe · OpenCV
 
-**[Kis Defter](https://github.com/kidusr/kis-defter)** (ኪስ ደብተር)\
+**Kis Defter** (ኪስ ደብተር)\
 A Telegram bookkeeper for small merchants in Addis Ababa: they record a sale by saying it in Amharic. A Whisper model, fine-tuned with LoRA and quantised to INT8, transcribes the voice note on a plain CPU; a rule-based parser extracts the item, price and payment method; and every evening the bot sends the day's income, expenses and profit, dated in the Ethiopian calendar.\
 Python · Whisper · LoRA · CTranslate2 · Telegram Bot API
 
-**[CourtIntel](https://github.com/kidusr/basketball-analysis)**\
+**CourtIntel**\
 Turns basketball game footage into a scouting report. Built on an open-source player and ball tracking pipeline, it adds floor-spacing analysis, sprint and workload tracking, court heatmaps, passing networks and player archetypes, presented in a coaching dashboard.\
 Python · YOLO · pandas · Streamlit · React
 
