@@ -29,9 +29,9 @@ Computer vision engineer · M.Sc. Computer Science and Technology, Central China
 Proctoring for remote interviews from an ordinary webcam. It spots phones, notes and second people, notices when someone else takes the seat or the video is a replayed loop, and learns where the candidate's screen is, so the camera can sit anywhere.\
 Python · PyTorch · YOLO11 · MediaPipe · OpenCV
 
-**Kis Defter** (ኪስ ደብተር)\
-A Telegram bookkeeper for small merchants in Addis Ababa: they record a sale by saying it in Amharic. A Whisper model, fine-tuned with LoRA and quantised to INT8, transcribes the voice note on a plain CPU; a rule-based parser extracts the item, price and payment method; and every evening the bot sends the day's income, expenses and profit, dated in the Ethiopian calendar.\
-Python · Whisper · LoRA · CTranslate2 · Telegram Bot API
+**[Kis Defter](https://github.com/Kidusr/kis-defter)** (ኪስ ደብተር)\
+A Telegram bookkeeper for small merchants in Addis Ababa: they record a sale by saying it in Amharic. Whisper-small, fully fine-tuned on 16.8k Amharic clips and quantised to INT8, transcribes the voice note on a plain CPU (16% character error rate on FLEURS); a rule-based parser extracts the item, price and payment method; and the bot tracks customer credit and sends a daily report, dated in the Ethiopian calendar.\
+Python · Whisper · Hugging Face Transformers · CTranslate2 · SQLite · Telegram Bot API
 
 **[CourtIntel](https://github.com/Kidusr/courtintel)**\
 Turns a single-camera basketball clip into game analytics. It detects and tracks players and the ball, maps them onto a 2D court through a keypoint homography, and measures speed, workload, spacing, court control, possession and passes. The results drive a film room that keeps the video and the tactical court in sync, coach, player and scout views, auto-ranked highlights, and a Streamlit dashboard.\
